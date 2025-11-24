@@ -1,0 +1,4523 @@
+Page Not Found | NVIDIA
+NVIDIA Home
+NVIDIA Home
+Menu icon
+Menu icon
+Close
+Close icon
+Close
+Close icon
+Close
+Close icon
+Caret down icon
+Accordion is closed, click to open.
+Caret down icon
+Accordion is closed, click to open.
+Caret up icon
+Accordion is open, click to close.
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Shopping Cart
+Click to see cart items
+Search icon
+Click to search
+Visit your regional NVIDIA website for local content, pricing, and where to buy partners specific to your country.
+Argentina
+Australia
+België (Belgium)
+Belgique (Belgium)
+Brasil (Brazil)
+Canada
+Česká Republika (Czech Republic)
+Chile
+Colombia
+Danmark (Denmark)
+Deutschland (Germany)
+España (Spain)
+France
+India
+Italia (Italy)
+México (Mexico)
+Middle East
+Nederland (Netherlands)
+Norge (Norway)
+Österreich (Austria)
+Polska (Poland)
+Rest of Europe
+România (Romania)
+Singapore
+Suomi (Finland)
+Sverige (Sweden)
+Türkiye (Turkey)
+United Kingdom
+United States
+대한민국 (South Korea)
+中国大陆 (Mainland China)
+台灣 (Taiwan)
+日本 (Japan)
+Continue
+Skip to main content
+Artificial Intelligence Computing Leadership from NVIDIA
+Main Menu
+Products
+Cloud Services
+Data Center
+Embedded Systems
+Gaming and Creating
+Graphics Cards and GPUs
+Laptops
+Networking
+Professional Workstations
+Software
+Tools
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Cloud and Data Center
+Design and Simulation
+High-Performance Computing
+Robotics and Edge AI
+Autonomous Vehicles
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+Sign In
+NVIDIA Account
+NVIDIA Marketplace
+NVIDIA Account
+NVIDIA Marketplace
+Logout
+Log In
+LogOut
+Skip to main content
+Artificial Intelligence Computing Leadership from NVIDIA
+Sign In
+NVIDIA Account
+NVIDIA Marketplace
+NVIDIA Account
+NVIDIA Marketplace
+Logout
+NVIDIA
+NVIDIA logo
+Products
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+404 – Page Not Found
+Hmm, Looks Like This Page Is Missing
+We’re sorry: The page you’re looking for can’t be found. Head to our homepage to explore available topics or start a search.
+Company Information
+About Us
+Company Overview
+Investors
+Venture Capital (NVentures)
+NVIDIA Foundation
+Research
+Corporate Sustainability
+Technologies
+Careers
+News and Events
+Newsroom
+Company Blog
+Technical Blog
+Webinars
+Stay Informed
+Events Calendar
+GTC AI Conference
+NVIDIA On-Demand
+Popular Links
+Developers
+Partners
+Executive Insights
+Startups and VCs
+NVIDIA Connect for ISVs
+Documentation
+Technical Training
+Professional Services for Data Science
+Follow NVIDIA
+NVIDIA
+United States
+Privacy Policy
+Your Privacy Choices
+Terms of Service
+Accessibility
+Corporate Policies
+Product Security
+Contact
+Copyright © 2025 NVIDIA Corporation
+NVIDIA A100 | NVIDIA
+NVIDIA Home
+NVIDIA Home
+Menu icon
+Menu icon
+Close
+Close icon
+Close
+Close icon
+Close
+Close icon
+Caret down icon
+Accordion is closed, click to open.
+Caret down icon
+Accordion is closed, click to open.
+Caret up icon
+Accordion is open, click to close.
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Shopping Cart
+Click to see cart items
+Search icon
+Click to search
+Skip to main content
+Artificial Intelligence Computing Leadership from NVIDIA
+Main Menu
+Products
+Cloud Services
+Data Center
+Embedded Systems
+Gaming and Creating
+Graphics Cards and GPUs
+Laptops
+Networking
+Professional Workstations
+Software
+Tools
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Cloud and Data Center
+Design and Simulation
+High-Performance Computing
+Robotics and Edge AI
+Autonomous Vehicles
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+Log In
+Log Out
+Skip to main content
+Artificial Intelligence Computing Leadership from NVIDIA
+Login
+LogOut
+NVIDIA
+NVIDIA logo
+Products
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+Cloud & Data Center
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Overview
+NVIDIA Cloud Partners
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+Overview
+DGX Platform
+DGX SuperPOD
+DGX BasePOD
+Get DGX
+DGX Cloud
+DGX Cloud Benchmarking
+DGX Cloud on CSPs
+DGX Cloud Lepton
+DGX Cloud Innovation Lab
+Get Started With DGX Cloud
+Omniverse on DGX Cloud
+Grace CPU
+Overview
+NVIDIA GB300 NVL72
+NVIDIA GB200 NVL72
+Grace CPU Superchip
+Grace Hopper Superchip
+BlueField Networking Platform
+NVIDIA-Certified Systems
+Overview
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+Overview
+AI Enterprise Suite
+Overview
+Trial
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+DGX Cloud
+Grace CPU
+BlueField Networking Platform
+NVIDIA-Certified Systems
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+AI Enterprise Suite
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+Solutions
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Cloud Computing
+Overview
+NVIDIA Cloud Partners
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+Products
+Overview
+DGX Platform
+DGX SuperPOD
+DGX BasePOD
+Get DGX
+DGX Cloud
+DGX Cloud
+DGX Cloud Benchmarking
+DGX Cloud on CSPs
+DGX Cloud Lepton
+DGX Cloud Innovation Lab
+Get Started With DGX Cloud
+Omniverse on DGX Cloud
+Grace CPU
+Grace CPU
+Overview
+NVIDIA GB300 NVL72
+NVIDIA GB200 NVL72
+Grace CPU Superchip
+Grace Hopper Superchip
+BlueField Networking Platform
+NVIDIA-Certified Systems
+NVIDIA-Certified Systems
+Overview
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+Software
+Overview
+AI Enterprise Suite
+AI Enterprise Suite
+Overview
+Trial
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+AI Training
+AI Inference
+Analytics
+Utilization
+Specifications
+NVIDIA A100
+AI Training
+AI Inference
+Analytics
+Utilization
+Specifications
+NVIDIA A100 Tensor Core GPU
+Unprecedented acceleration at every scale
+Accelerating the Most Important Work of Our Time
+NVIDIA A100 Tensor Core GPU delivers unprecedented acceleration at every scale to power the world’s highest-performing elastic data centers for AI, data analytics, and HPC. Powered by the NVIDIA Ampere Architecture, A100 is the engine of the NVIDIA data center platform. A100 provides up to 20X higher performance over the prior generation and can be partitioned into seven GPU instances to dynamically adjust to shifting demands. The A100 80GB debuts the world’s fastest memory bandwidth at over 2 terabytes per second (TB/s) to run the largest models and datasets.
+Read NVIDIA A100 Datasheet
+(PDF 640 KB)
+Read NVIDIA A100 80GB PCIe Product Brief
+(PDF 380 KB)
+Read NVIDIA A100 40GB PCIe Product Brief
+(PDF 332 KB)
+Enterprise-Ready Software for AI
+The NVIDIA EGX
+platform includes optimized software that delivers accelerated computing across the infrastructure. With NVIDIA AI Enterprise, businesses can access an end-to-end, cloud-native suite of  AI and data analytics software that’s  optimized, certified, and supported by NVIDIA to run on VMware vSphere  with  NVIDIA-Certified  Systems. NVIDIA AI Enterprise includes key enabling technologies  from NVIDIA for  rapid deployment, management, and scaling of AI workloads  in the modern hybrid cloud.
+Learn More
+The Most Powerful
+End-to-End
+AI and
+HPC Data Center Platform
+A100 is part of the complete NVIDIA data center solution that incorporates building blocks across hardware, networking, software, libraries, and optimized AI models and applications from
+. Representing the most powerful end-to-end AI and HPC platform for data centers, it allows researchers to rapidly deliver real-world results and deploy solutions into production at scale.
+Making of Ampere Video
+WATCH VIDEO
+Deep Learning Training
+Up to 3X Higher AI Training on Largest Models
+DLRM Training
+DLRM on HugeCTR framework, precision = FP16 | ​NVIDIA A100 80GB batch size = 48 | NVIDIA A100 40GB batch size = 32 | NVIDIA V100 32GB batch size = 32.
+​AI models are exploding in complexity as they take on next-level challenges such as conversational AI. Training them requires massive compute power and scalability.
+NVIDIA A100
+Tensor Cores
+with Tensor Float (TF32) provide up to 20X higher performance over the NVIDIA Volta with zero code changes and an additional 2X boost with automatic mixed precision and FP16. When combined with NVIDIA
+NVLink
+, NVIDIA
+NVSwitch
+, PCI Gen4, NVIDIA
+InfiniBand
+, and the
+NVIDIA Magnum IO
+SDK, it’s possible to scale to thousands of A100 GPUs.
+A training workload like BERT can be solved at scale in under a minute by 2,048 A100 GPUs, a world record for time to solution.
+For the largest models with massive data tables like deep learning recommendation models (DLRM), A100 80GB reaches up to 1.3 TB of unified memory per node and delivers up to a 3X throughput increase over A100 40GB.
+NVIDIA’s leadership in
+MLPerf
+, setting multiple performance records in the industry-wide benchmark for AI training.
+Learn More About A100 for Training
+Deep Learning Inference
+A100 introduces groundbreaking features to optimize inference workloads. It accelerates a full range of precision, from FP32 to INT4. Multi-Instance GPU (
+) technology lets multiple networks operate simultaneously on a single A100 for optimal utilization of compute resources. And structural sparsity support delivers up to 2X more performance on top of A100’s other inference performance gains.
+On state-of-the-art conversational AI models like BERT, A100 accelerates inference throughput up to 249X over CPUs.
+On the most complex models that are batch-size constrained like RNN-T for automatic speech recognition, A100 80GB’s increased memory capacity doubles the size of each MIG and delivers up to 1.25X higher throughput over A100 40GB.
+NVIDIA’s market-leading performance was demonstrated in
+MLPerf Inference
+. A100 brings 20X more performance to further extend that leadership.
+Learn More About A100 for Inference
+Up to 249X Higher AI Inference Performance
+Over CPUs
+BERT-LARGE Inference
+BERT-Large Inference | CPU only: Xeon Gold 6240 @ 2.60 GHz, precision = FP32, batch size = 128 | V100: NVIDIA TensorRT
+(TRT) 7.2, precision = INT8, batch size = 256 | A100 40GB and 80GB, batch size = 256, precision = INT8 with sparsity.​
+Up to 1.25X Higher AI Inference Performance
+Over A100 40GB
+RNN-T Inference: Single Stream
+MLPerf 0.7 RNN-T measured with (1/7) MIG slices. Framework: TensorRT 7.2, dataset = LibriSpeech, precision = FP16.
+High-Performance Computing
+To unlock next-generation discoveries, scientists look to simulations to better understand the world around us.
+NVIDIA A100 introduces double precision Tensor Cores  to deliver the biggest leap in HPC performance since the introduction of GPUs. Combined with 80GB of the fastest GPU memory, researchers can reduce a 10-hour, double-precision simulation to under four hours on A100. HPC applications can also leverage TF32 to achieve up to 11X higher throughput for single-precision, dense matrix-multiply operations.
+For the HPC applications with the largest datasets, A100 80GB’s additional memory delivers up to a 2X throughput increase with Quantum Espresso, a materials simulation. This massive memory and unprecedented memory bandwidth makes the A100 80GB the ideal platform for next-generation workloads.
+Review Latest GPU Performance on HPC Applications
+11X More HPC Performance  in Four Years
+Top HPC Apps​
+Geometric mean of application speedups vs. P100: Benchmark application: Amber [PME-Cellulose_NVE], Chroma [szscl21_24_128], GROMACS  [ADH Dodec], MILC [Apex Medium], NAMD [stmv_nve_cuda], PyTorch (BERT-Large Fine Tuner], Quantum Espresso [AUSURF112-jR]; Random Forest FP32 [make_blobs (160000 x 64 : 10)], TensorFlow [ResNet-50], VASP 6 [Si Huge] | GPU node with dual-socket CPUs with 4x NVIDIA P100, V100, or A100 GPUs.
+Up to 1.8X Higher Performance  for HPC Applications
+Quantum Espresso​
+Quantum Espresso measured using CNT10POR8 dataset, precision = FP64.
+High-Performance Data Analytics
+2X Faster than A100 40GB on Big Data Analytics Benchmark
+Big data analytics benchmark |  30 analytical retail queries, ETL, ML, NLP on 10TB dataset | V100 32GB, RAPIDS/Dask | A100 40GB and A100 80GB, RAPIDS/Dask/BlazingSQL​
+Data scientists need to be able to analyze, visualize, and turn massive datasets into insights. But scale-out solutions are often bogged down by datasets scattered across multiple servers.
+Accelerated servers with A100 provide the needed compute power—along with massive memory, over 2 TB/sec of memory bandwidth, and scalability with NVIDIA
+NVLink
+and NVSwitch
+, —to tackle these workloads. Combined with InfiniBand,
+NVIDIA Magnum IO
+and the
+RAPIDS
+suite of open-source libraries, including the RAPIDS Accelerator for Apache Spark for GPU-accelerated data analytics, the NVIDIA data center platform accelerates these huge workloads at unprecedented levels of performance and efficiency.
+On a big data analytics benchmark, A100 80GB delivered insights with a 2X increase over A100 40GB, making it ideally suited for emerging workloads with exploding dataset sizes.
+Learn More About Data Analytics
+Enterprise-Ready Utilization
+7X Higher Inference Throughput with Multi-Instance GPU (MIG)
+BERT Large Inference
+BERT Large Inference | NVIDIA TensorRT
+(TRT) 7.1 | NVIDIA T4 Tensor Core GPU: TRT 7.1, precision = INT8, batch size = 256 | V100: TRT 7.1, precision = FP16, batch size = 256 | A100 with 1 or 7 MIG instances of 1g.5gb: batch size = 94, precision = INT8 with sparsity.​
+A100 with
+maximizes the utilization of GPU-accelerated infrastructure. With MIG, an A100 GPU can be partitioned into as many as seven independent instances, giving multiple users access to GPU acceleration. With A100 40GB, each MIG instance can be allocated up to 5GB, and with A100 80GB’s increased memory capacity, that size is doubled to 10GB.
+MIG works with Kubernetes, containers, and
+hypervisor-based server virtualization
+. MIG lets infrastructure managers offer a right-sized GPU with guaranteed quality of service (QoS) for every job, extending the reach of accelerated computing resources to every user.
+Learn More About Mig
+Get the Most From Your Systems
+An NVIDIA-Certified System, comprising of A100 and NVIDIA Mellanox SmartnNICs and DPUs is validated for performance, functionality, scalability, and security allowing enterprises to easily deploy complete solutions for AI workloads from the NVIDIA NGC catalog.
+Learn More
+Data Center GPU
+NVIDIA A100 for HGX
+Ultimate performance for all workloads.
+NVIDIA A100 for PCIe
+Highest versatility for all workloads.
+Specifications
+A100 80GB PCIe
+A100 80GB SXM
+9.7 TFLOPS
+FP64 Tensor Core
+19.5 TFLOPS
+19.5 TFLOPS
+Tensor Float 32 (TF32)
+156 TFLOPS | 312 TFLOPS*
+BFLOAT16 Tensor Core
+312 TFLOPS | 624 TFLOPS*
+FP16 Tensor Core
+312 TFLOPS | 624 TFLOPS*
+INT8 Tensor Core
+624 TOPS | 1248 TOPS*
+GPU Memory
+80GB HBM2e
+80GB HBM2e
+GPU Memory Bandwidth
+1,935 GB/s
+2,039 GB/s
+Max Thermal Design Power (TDP)
+400W ***
+Multi-Instance GPU
+Up to 7 MIGs @ 10GB
+Up to 7 MIGs @ 10GB
+Form Factor
+Dual-slot air-cooled or single-slot liquid-cooled
+Interconnect
+NVIDIA
+NVLink
+Bridge
+for 2 GPUs: 600 GB/s **
+PCIe Gen4: 64 GB/s
+NVLink: 600 GB/s
+PCIe Gen4: 64 GB/s
+Server Options
+Partner and NVIDIA-Certified Systems™ with 1-8 GPUs
+NVIDIA HGX™ A100-Partner and NVIDIA-Certified Systems with 4,8, or 16 GPUs NVIDIA DGX™ A100 with 8 GPUs
+* With sparsity
+** SXM4 GPUs via HGX A100 server boards; PCIe GPUs via NVLink Bridge for up to two GPUs
+*** 400W TDP for standard configuration. HGX A100-80GB custom thermal solution (CTS) SKU can support TDPs up to 500W
+See the Latest MLPerf Benchmark Data
+View Results
+Inside the NVIDIA Ampere Architecture
+Learn what’s new with the NVIDIA Ampere architecture and its implementation in the NVIDIA A100 GPU.
+Read Whitepaper
+Products
+Data Center GPUs
+NVIDIA DGX Platform
+NVIDIA HGX Platform
+Networking Products
+Virtual GPUs
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Where to Buy
+Company Info
+About Us
+Company Overview
+Investors
+Venture Capital (NVentures)
+NVIDIA Foundation
+Research
+Social Responsibility
+Technologies
+Careers
+Sign Up for Data Center News
+Subscribe
+Follow Data Center
+Facebook
+LinkedIn
+Twitter
+YouTube
+NVIDIA
+United States
+Privacy Policy
+Your Privacy Choices
+Terms of Service
+Accessibility
+Corporate Policies
+Product Security
+Contact
+Copyright © 2025 NVIDIA Corporation
+H100 GPU | NVIDIA
+NVIDIA Home
+NVIDIA Home
+Menu icon
+Menu icon
+Close
+Close icon
+Close
+Close icon
+Close
+Close icon
+Caret down icon
+Accordion is closed, click to open.
+Caret down icon
+Accordion is closed, click to open.
+Caret up icon
+Accordion is open, click to close.
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Shopping Cart
+Click to see cart items
+Search icon
+Click to search
+Visit your regional NVIDIA website for local content, pricing, and where to buy partners specific to your country.
+Argentina
+Australia
+België (Belgium)
+Belgique (Belgium)
+Brasil (Brazil)
+Canada
+Česká Republika (Czech Republic)
+Chile
+Colombia
+Danmark (Denmark)
+Deutschland (Germany)
+España (Spain)
+France
+India
+Italia (Italy)
+México (Mexico)
+Middle East
+Nederland (Netherlands)
+Norge (Norway)
+Österreich (Austria)
+Polska (Poland)
+Rest of Europe
+România (Romania)
+Singapore
+Suomi (Finland)
+Sverige (Sweden)
+Türkiye (Turkey)
+United Kingdom
+United States
+대한민국 (South Korea)
+中国大陆 (Mainland China)
+台灣 (Taiwan)
+日本 (Japan)
+Continue
+Skip to main content
+Artificial Intelligence Computing Leadership from NVIDIA
+Main Menu
+Products
+Cloud Services
+Data Center
+Embedded Systems
+Gaming and Creating
+Graphics Cards and GPUs
+Laptops
+Networking
+Professional Workstations
+Software
+Tools
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Cloud and Data Center
+Design and Simulation
+High-Performance Computing
+Robotics and Edge AI
+Autonomous Vehicles
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+Log In
+LogOut
+Skip to main content
+Artificial Intelligence Computing Leadership from NVIDIA
+Login
+LogOut
+NVIDIA
+NVIDIA logo
+Products
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+Cloud & Data Center
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Overview
+NVIDIA Cloud Partners
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+Overview
+DGX Platform
+DGX SuperPOD
+DGX BasePOD
+Get DGX
+DGX Cloud
+DGX Cloud Benchmarking
+DGX Cloud on CSPs
+DGX Cloud Lepton
+DGX Cloud Innovation Lab
+Get Started With DGX Cloud
+Omniverse on DGX Cloud
+Grace CPU
+Overview
+NVIDIA GB300 NVL72
+NVIDIA GB200 NVL72
+Grace CPU Superchip
+Grace Hopper Superchip
+BlueField Networking Platform
+NVIDIA-Certified Systems
+Overview
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+Overview
+AI Enterprise Suite
+Overview
+Trial
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+DGX Cloud
+Grace CPU
+BlueField Networking Platform
+NVIDIA-Certified Systems
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+AI Enterprise Suite
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+Solutions
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Cloud Computing
+Overview
+NVIDIA Cloud Partners
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+Products
+Overview
+DGX Platform
+DGX SuperPOD
+DGX BasePOD
+Get DGX
+DGX Cloud
+DGX Cloud
+DGX Cloud Benchmarking
+DGX Cloud on CSPs
+DGX Cloud Lepton
+DGX Cloud Innovation Lab
+Get Started With DGX Cloud
+Omniverse on DGX Cloud
+Grace CPU
+Grace CPU
+Overview
+NVIDIA GB300 NVL72
+NVIDIA GB200 NVL72
+Grace CPU Superchip
+Grace Hopper Superchip
+BlueField Networking Platform
+NVIDIA-Certified Systems
+NVIDIA-Certified Systems
+Overview
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+Software
+Overview
+AI Enterprise Suite
+AI Enterprise Suite
+Overview
+Trial
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+NVIDIA H100 GPU
+Extraordinary performance, scalability, and security for every data center.
+View Datasheet
+Introduction
+Workloads
+H100 NVL
+NVIDIA Enterprise
+Specifications
+Introduction
+Workloads
+H100 NVL
+NVIDIA Enterprise
+Specifications
+Introduction
+Workloads
+H100 NVL
+NVIDIA Enterprise
+Specifications
+An Order-of-Magnitude Leap for Accelerated Computing
+The NVIDIA H100 GPU delivers exceptional performance, scalability, and security for every workload. H100 uses breakthrough innovations based on the
+NVIDIA Hopper™ architecture
+to deliver industry-leading conversational AI, speeding up large language models (LLMs) by 30X. H100 also includes a dedicated Transformer Engine to solve trillion-parameter language models.
+Read NVIDIA H100 Datasheet
+NVIDIA H100 NVL Product Brief
+Securely Accelerate Workloads From Enterprise to Exascale
+Up to 4X Higher AI Training on GPT-3
+Projected performance subject to change.  GPT-3 175B training A100 cluster: HDR IB network, H100 cluster: NDR IB network | Mixture of Experts (MoE) Training Transformer Switch-XXL variant with 395B parameters on 1T token dataset,  A100 cluster: HDR IB network, H100 cluster: NDR IB network with NVLink Switch System where indicated.
+Transformational AI Training
+H100 features fourth-generation Tensor Cores and a Transformer Engine with FP8 precision that provides up to 4X faster training over the prior generation for GPT-3 (175B) models. The combination of fourth-generation NVLink, which offers 900 gigabytes per second (GB/s) of GPU-to-GPU interconnect; NDR Quantum-2 InfiniBand networking, which accelerates communication by every GPU across nodes; PCIe Gen5; and
+NVIDIA Magnum IO™
+software delivers efficient scalability from small enterprise systems to massive, unified GPU clusters.
+Deploying H100 GPUs at data center scale delivers outstanding performance and brings the next generation of exascale high-performance computing (HPC) and trillion-parameter AI within the reach of all researchers.
+Experience NVIDIA AI and NVIDIA H100 on NVIDIA LaunchPad
+Real-Time Deep Learning Inference
+AI solves a wide array of business challenges, using an equally wide array of neural networks. A great AI inference accelerator has to not only deliver the highest performance but also the versatility to accelerate these networks.
+H100 extends NVIDIA’s market-leading inference leadership with several advancements that accelerate inference by up to 30X and deliver the lowest latency. Fourth-generation Tensor Cores speed up all precisions, including FP64, TF32, FP32, FP16, INT8, and now FP8, to reduce memory usage and increase performance while still maintaining accuracy for LLMs.
+Up to 30X Higher AI Inference Performance on the Largest Models
+Megatron chatbot inference (530 billion parameters)
+Projected performance subject to change. Inference on Megatron 530B parameter model based chatbot for input sequence length=128, output sequence length =20 | A100 cluster: HDR IB network | H100 cluster: NVLink Switch System, NDR IB
+Up to 7X Higher Performance for HPC Applications
+Projected performance subject to change. 3D FFT (4K^3) throughput | A100 cluster: HDR IB network | H100 cluster: NVLink Switch System, NDR IB | Genome Sequencing (Smith-Waterman) | 1 A100 | 1 H100
+Exascale High-Performance Computing
+The NVIDIA data center platform consistently delivers performance gains beyond Moore’s law. And H100’s new breakthrough AI capabilities further amplify the power of HPC+AI to accelerate time to discovery for scientists and researchers working on solving the world’s most important challenges.
+H100 triples the floating-point operations per second (FLOPS) of double-precision Tensor Cores, delivering 60 teraflops of FP64 computing for HPC. AI-fused HPC applications can also leverage H100’s TF32 precision to achieve one petaflop of throughput for single-precision matrix-multiply operations, with zero code changes.
+H100 also features new DPX instructions that deliver 7X higher performance over A100 and 40X speedups over CPUs on dynamic programming algorithms such as Smith-Waterman for DNA sequence alignment and protein alignment for protein structure prediction.
+Review Latest GPU Performance on HPC Applications
+DPX instructions comparison NVIDIA HGX™ H100 4-GPU vs dual socket 32-core IceLake.
+Accelerated Data Analytics
+Data analytics often consumes the majority of time in AI application development. Since large datasets are scattered across multiple servers, scale-out solutions with commodity CPU-only servers get bogged down by a lack of scalable computing performance.
+Accelerated servers with H100 deliver the compute power—along with 3 terabytes per second (TB/s) of memory bandwidth per GPU and scalability with NVLink and NVSwitch™—to tackle data analytics with high performance and scale to support massive datasets. Combined with NVIDIA Quantum-2 InfiniBand, Magnum IO software, GPU-accelerated Spark 3.0, and
+NVIDIA RAPIDS™
+, the NVIDIA data center platform is uniquely able to accelerate these huge workloads with higher performance and efficiency.
+Enterprise-Ready Utilization
+IT managers seek to maximize utilization (both peak and average) of compute resources in the data center. They often employ dynamic reconfiguration of compute to right-size resources for the workloads in use.
+H100 with MIG lets infrastructure managers standardize their GPU-accelerated infrastructure while having the flexibility to provision GPU resources with greater granularity to securely provide developers the right amount of accelerated compute and optimize usage of all their GPU resources.
+Learn More About MIG
+Built-In Confidential Computing
+Traditional Confidential Computing solutions are CPU-based, which is too limited for compute-intensive workloads such as AI at scale. NVIDIA Confidential Computing is a built-in security feature of the
+NVIDIA Hopper architecture
+that made H100 the world’s first accelerator with these capabilities. With
+NVIDIA Blackwell
+, the opportunity to exponentially increase performance while protecting the confidentiality and integrity of data and applications in use has the ability to unlock data insights like never before. Customers can now use a hardware-based trusted execution environment (TEE) that secures and isolates the entire workload in the most performant way.
+Learn More About NVIDIA Confidential Computing
+Exceptional Performance for Large-Scale AI and HPC
+The Hopper GPU will power the NVIDIA Grace Hopper™ CPU+GPU architecture, purpose-built for terabyte-scale accelerated computing and providing 10X higher performance on large-model AI and HPC. The NVIDIA Grace CPU leverages the flexibility of the Arm® architecture to create a CPU and server architecture designed from the ground up for accelerated computing. The Hopper GPU is paired with the Grace CPU using NVIDIA’s ultra-fast chip-to-chip interconnect, delivering 900GB/s of bandwidth, 7X faster than PCIe Gen5. This innovative design will deliver up to 30X higher aggregate system memory bandwidth to the GPU compared to today's fastest servers and up to 10X higher performance for applications running terabytes of data.
+Learn More About NVIDIA Grace
+Supercharge Large Language Model Inference With H100 NVL
+For LLMs up to 70 billion parameters (Llama 2 70B), the PCIe-based NVIDIA H100 NVL with NVLink bridge utilizes Transformer Engine, NVLink, and 188GB HBM3 memory to provide optimum performance and easy scaling across any data center, bringing LLMs to the mainstream. Servers equipped with H100 NVL GPUs increase Llama 2 70B performance up to 5x over NVIDIA A100 systems while maintaining low latency in power-constrained data center environments.
+Enterprise-Ready: AI Software Streamlines Development and Deployment
+NVIDIA H100 NVL is bundled with a five-year
+NVIDIA Enterprise
+subscription. This subscription includes NVIDIA AI Enterprise to simplify the way you build an enterprise AI-ready platform. H100 accelerates AI development and deployment for production-ready generative AI solutions, including computer vision, speech AI, retrieval augmented generation (RAG), and more. NVIDIA AI Enterprise includes
+NVIDIA NIM
+, a set of easy-to-use microservices designed to speed up enterprise generative AI deployment. Together, deployments have enterprise-grade security, manageability, stability, and support. This results in performance-optimized AI solutions that deliver faster business value and actionable insights.
+Activate Your NVIDIA AI Enterprise License
+Product Specifications
+H100 SXM
+H100 NVL
+34 teraFLOPS
+30 teraFLOPs
+FP64 Tensor Core
+67 teraFLOPS
+60 teraFLOPs
+67 teraFLOPS
+60 teraFLOPs
+TF32 Tensor Core
+989 teraFLOPS
+835 teraFLOPs
+BFLOAT16 Tensor Core
+1,979 teraFLOPS
+1,671 teraFLOPS
+FP16 Tensor Core
+1,979 teraFLOPS
+1,671 teraFLOPS
+FP8 Tensor Core
+3,958 teraFLOPS
+3,341 teraFLOPS
+INT8 Tensor Core
+3,958 TOPS
+3,341 TOPS
+GPU Memory
+GPU Memory Bandwidth
+3.35TB/s
+3.9TB/s
+Decoders
+7 NVDEC
+7 JPEG
+7 NVDEC
+7 JPEG
+Max Thermal Design Power (TDP)
+Up to 700W (configurable)
+350-400W (configurable)
+Multi-Instance GPUs
+Up to 7 MIGS @ 10GB each
+Up to 7 MIGS @ 12GB each
+Form Factor
+dual-slot air-cooled
+Interconnect
+NVIDIA NVLink™: 900GB/s
+PCIe Gen5: 128GB/s
+NVIDIA NVLink: 600GB/s
+PCIe Gen5: 128GB/s
+Server Options
+NVIDIA HGX H100 Partner and NVIDIA-
+Certified Systems
+with 4 or 8 GPUs
+NVIDIA DGX H100 with 8 GPUs
+Partner and NVIDIA-Certified Systems with 1–8 GPUs
+NVIDIA AI Enterprise
+Add-on
+Included
+* With sparsity
+Take a deep dive into the NVIDIA Hopper architecture.
+Read Whitepaper
+Products
+Data Center GPUs
+NVIDIA DGX Platform
+NVIDIA HGX Platform
+Networking Products
+Virtual GPUs
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Where to Buy
+Company Info
+About Us
+Company Overview
+Investors
+Venture Capital (NVentures)
+NVIDIA Foundation
+Research
+Social Responsibility
+Technologies
+Careers
+Follow Data Center
+NVIDIA
+United States
+Privacy Policy
+Your Privacy Choices
+Terms of Service
+Accessibility
+Corporate Policies
+Product Security
+Contact
+Copyright © 2025 NVIDIA Corporation
+Page Not Found | NVIDIA
+NVIDIA Home
+NVIDIA Home
+Menu icon
+Menu icon
+Close
+Close icon
+Close
+Close icon
+Close
+Close icon
+Caret down icon
+Accordion is closed, click to open.
+Caret down icon
+Accordion is closed, click to open.
+Caret up icon
+Accordion is open, click to close.
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Shopping Cart
+Click to see cart items
+Search icon
+Click to search
+Visit your regional NVIDIA website for local content, pricing, and where to buy partners specific to your country.
+Argentina
+Australia
+België (Belgium)
+Belgique (Belgium)
+Brasil (Brazil)
+Canada
+Česká Republika (Czech Republic)
+Chile
+Colombia
+Danmark (Denmark)
+Deutschland (Germany)
+España (Spain)
+France
+India
+Italia (Italy)
+México (Mexico)
+Middle East
+Nederland (Netherlands)
+Norge (Norway)
+Österreich (Austria)
+Polska (Poland)
+Rest of Europe
+România (Romania)
+Singapore
+Suomi (Finland)
+Sverige (Sweden)
+Türkiye (Turkey)
+United Kingdom
+United States
+대한민국 (South Korea)
+中国大陆 (Mainland China)
+台灣 (Taiwan)
+日本 (Japan)
+Continue
+Skip to main content
+Artificial Intelligence Computing Leadership from NVIDIA
+Main Menu
+Products
+Cloud Services
+Data Center
+Embedded Systems
+Gaming and Creating
+Graphics Cards and GPUs
+Laptops
+Networking
+Professional Workstations
+Software
+Tools
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Cloud and Data Center
+Design and Simulation
+High-Performance Computing
+Robotics and Edge AI
+Autonomous Vehicles
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+Sign In
+NVIDIA Account
+NVIDIA Marketplace
+NVIDIA Account
+NVIDIA Marketplace
+Logout
+Log In
+LogOut
+Skip to main content
+Sign In
+NVIDIA Account
+NVIDIA Marketplace
+NVIDIA Account
+NVIDIA Marketplace
+Logout
+NVIDIA
+NVIDIA logo
+Products
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+404 – Page Not Found
+Hmm, Looks Like This Page Is Missing
+We’re sorry: The page you’re looking for can’t be found. Head to our homepage to explore available topics or start a search.
+Company Information
+About Us
+Company Overview
+Investors
+Venture Capital (NVentures)
+NVIDIA Foundation
+Research
+Corporate Sustainability
+Technologies
+Careers
+News and Events
+Newsroom
+Company Blog
+Technical Blog
+Webinars
+Stay Informed
+Events Calendar
+GTC AI Conference
+NVIDIA On-Demand
+Popular Links
+Developers
+Partners
+Executive Insights
+Startups and VCs
+NVIDIA Connect for ISVs
+Documentation
+Technical Training
+Professional Services for Data Science
+Follow NVIDIA
+NVIDIA
+United States
+Privacy Policy
+Your Privacy Choices
+Terms of Service
+Accessibility
+Corporate Policies
+Product Security
+Contact
+Copyright © 2025 NVIDIA Corporation
+CUDA Platform for Accelerated Computing | NVIDIA Developer
+NVIDIA CUDA
+NVIDIA CUDA
+CUDA is NVIDIA’s platform for accelerated computing and the foundation for GPU computing.
+Download:
+Download CUDA Toolkit
+Quick Links:
+Documentation
+Programming Guide
+Tutorials and Samples
+GPU Support
+Forum
+Get Started With CUDA
+Get the CUDA Development Environment
+CUDA Toolkit
+The NVIDIA® CUDA® Toolkit provides the development environment for creating high-performance, GPU-accelerated applications. The toolkit includes GPU-accelerated libraries, debugging and optimization tools, a C++ compiler, and a runtime library.
+Learn More
+Write GPU-Powered Python
+CUDA Python
+As one of the most popular programming languages today for AI and high-performance computing (HPC), Python developers can build robust GPU applications directly in Python.
+Learn More
+Use Prebuilt, Optimized Libraries
+CUDA-X Libraries
+NVIDIA CUDA-X™, built on CUDA, is a collection of libraries that deliver dramatically higher performance across application domains, including AI and HPC.
+Explore CUDA-X Libraries
+Build, debug, and profile software
+Nsight Developer Tools
+NVIDIA Nsight™ tools are a powerful set of libraries, SDKs, and developer tools spanning across desktop and mobile targets. They enable developers to build, debug, profile, and develop software that utilizes the latest accelerated computing hardware.
+Explore Nsight Tools
+CUDA Fundamentals
+CUDA Programming Guide
+Click Image to Enlarge
+What Is CUDA?
+CUDA is NVIDIA's platform for accelerated computing, providing the software layer that enables applications to harness the power of GPUs. Developers can program in languages such as C++, Python, and Fortran or leverage GPU-accelerated libraries and frameworks like PyTorch. This flexibility lets developers integrate GPU computing into any layer of their software stack to achieve optimal functionality and performance.
+CUDA Toolkit
+, an integral component of the CUDA platform, provides the compiler, libraries, and developer tools required to develop GPU applications.
+What’s CUDA All About Anyway?
+Learn about the CUDA ecosystem that helps developers solve real-world challenges.
+Watch Video
+Learn CUDA C++
+Learn the fundamentals of CUDA C++ with a collection of guided notebooks.
+Start Learning
+Learn CUDA Python
+Get started with GPU development using Python with a collection of guided notebooks.
+Start Learning
+How to Write a CUDA Program
+Learn about the CUDA ecosystem and how to write CUDA programs.
+Watch Video
+Examples of How CUDA Is Used Today
+Artificial Intelligence
+LLM Training
+Train a reasoning module using NVIDIA NeMo™ Framework and NeMo Curator.
+Blog:
+Train a Reasoning-Capable LLM in One Weekend With NVIDIA NeMo
+Code:
+NeMo Framework
+Notebook:
+Train Your Own Reasoning Model in 48 Hours
+Artificial Intelligence
+LLM Inference
+Deploy AI models using NVIDIA Dynamo, an open-source, low-latency, modular inference framework.
+Blog:
+NVIDIA Dynamo, A Low-Latency Distributed Inference Framework for Scaling Reasoning AI Models
+Guide:
+NVIDIA Dynamo
+Training:
+Deploy LLM Inference With NVIDIA Dynamo and vLLM
+Data Science
+DataFrame and SQL Acceleration With cuDF
+cuDF is a GPU-accelerated library that optimizes fundamental DataFrame and SQL operations. It includes drop-in accelerators for popular DataFrame tools like pandas, Polars, and Apache Spark with no code changes required.
+Notebook:
+Build an Interactive Data Analytics Dashboard
+Video:
+Accelerated Exploratory Data Analysis With pandas on NVIDIA GPUs (16:07
+User Guide:
+User Guide:
+Apache Spark Accelerated With cuDF
+Robotics
+World Foundation Models With NVIDIA Cosmos
+Accelerate physical AI development for autonomous vehicles (AVs), robots, and video analytics AI agents.
+Blog:
+AI Foundation Models With NVIDIA Cosmos™ Predict-2
+Github:
+Cosmos Predict-2
+Github:
+Cosmos
+Quantum Computing
+Accelerated Quantum Computing With NVIDIA CUDA-Q
+NVIDIA CUDA-Q™ is the quantum processing unit (QPU)-agnostic platform for accelerated quantum supercomputing.
+Blog:
+NVIDIA CUDA-Q Powers Quantum Applications Research
+Docs:
+CUDA-Q
+Training:
+CUDA-Q Academic
+Computer-Aided Engineering
+AI-Powered CAE Simulations
+Accelerate your CAE simulations with CUDA-X-accelerated CAE tools, AI emulation, GPU acceleration, and real-time digital twins to design and build new technologies.
+Blog:
+How to Run AI-Powered CAE Simulations
+Guide:
+NVIDIA PhysicsNeMo™
+Training:
+Accelerating Computer-Aided Engineering (CAE) With NVIDIA AI Physics Technology
+View Accelerated Computing Learning Path
+CUDA Resources
+Blogs
+Sessions
+Training
+An Even Easier Introduction to CUDA
+An interactive accompaniment to Mark Harris's popular blog post “An Even Easier Introduction to CUDA.”
+Learn More About CUDA
+Getting Started With Accelerated Computing in Modern CUDA C++
+Learn how to write, compile, and run GPU-accelerated code.
+Learn More About Accelerating C++ Code with CUDA
+Accelerated Computing Hub
+Learn more about how to use CUDA in the Accelerated Computing Hub, which includes C++ and Python step-by-step tutorials and user guides.
+Learn More About Accelerated Computing Hub
+View Accelerated Computing Learning Path
+Get started with CUDA today.
+Download CUDA Toolkit
+NVLink & NVSwitch: Fastest HPC Data Center Platform | NVIDIA
+NVIDIA Home
+NVIDIA Home
+Menu icon
+Menu icon
+Close
+Close icon
+Close
+Close icon
+Close
+Close icon
+Caret down icon
+Accordion is closed, click to open.
+Caret down icon
+Accordion is closed, click to open.
+Caret up icon
+Accordion is open, click to close.
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand
+Caret right icon
+Click to expand menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Caret left icon
+Click to collapse menu.
+Shopping Cart
+Click to see cart items
+Search icon
+Click to search
+Visit your regional NVIDIA website for local content, pricing, and where to buy partners specific to your country.
+Argentina
+Australia
+België (Belgium)
+Belgique (Belgium)
+Brasil (Brazil)
+Canada
+Česká Republika (Czech Republic)
+Chile
+Colombia
+Danmark (Denmark)
+Deutschland (Germany)
+España (Spain)
+France
+India
+Italia (Italy)
+México (Mexico)
+Middle East
+Nederland (Netherlands)
+Norge (Norway)
+Österreich (Austria)
+Polska (Poland)
+Rest of Europe
+România (Romania)
+Singapore
+Suomi (Finland)
+Sverige (Sweden)
+Türkiye (Turkey)
+United Kingdom
+United States
+대한민국 (South Korea)
+中国大陆 (Mainland China)
+台灣 (Taiwan)
+日本 (Japan)
+Continue
+Skip to main content
+Artificial Intelligence Computing Leadership from NVIDIA
+Main Menu
+Products
+Cloud Services
+Data Center
+Embedded Systems
+Gaming and Creating
+Graphics Cards and GPUs
+Laptops
+Networking
+Professional Workstations
+Software
+Tools
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Cloud and Data Center
+Design and Simulation
+High-Performance Computing
+Robotics and Edge AI
+Autonomous Vehicles
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+Log In
+LogOut
+Skip to main content
+Login
+LogOut
+NVIDIA
+NVIDIA logo
+Products
+Cloud Services
+BioNeMo
+AI-driven platform for life sciences research and discovery
+DGX Cloud
+Fully managed end-to-end AI platform on leading clouds
+NVIDIA APIs
+Explore, test, and deploy AI models and agents
+Omniverse Cloud
+Integrate advanced simulation and AI into complex 3D workflows
+Private Registry
+Guide for using NVIDIA NGC private registry with GPU cloud
+NVIDIA NGC
+Accelerated, containerized AI models and SDKs
+Data Center
+Overview
+Modernizing data centers with AI and accelerated computing
+DGX Platform
+Enterprise AI factory for model development and deployment
+Grace CPU
+Architecture for data centers that transform data into intelligence
+HGX Platform
+A supercomputer purpose-built for AI and HPC
+IGX Platform
+Advanced functional safety and security for edge AI
+MGX Platform
+Accelerated computing with modular servers
+OVX Systems
+Scalable data center infrastructure for high-performance AI
+Embedded Systems
+Jetson
+Leading platform for autonomous machines and embedded applications
+DRIVE AGX
+Powerful in-vehicle computing for AI-driven autonomous vehicle systems
+Clara AGX
+AI-powered computing for innovative medical devices and imaging
+Gaming and Creating
+GeForce
+Explore graphics cards, gaming solutions, AI technology, and more
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+Gaming Laptops
+Thinnest and longest lasting RTX laptops, optimized by Max-Q
+G-SYNC Monitors
+Smooth, tear-free gaming with NVIDIA G-SYNC monitors
+Neural rendering tech boosts FPS and enhances image quality
+Reflex
+Ultimate responsiveness for faster reactions and better aim
+RTX AI PCs
+AI PCs for gaming, creating, productivity and development
+NVIDIA Studio
+High performance laptops and desktops, purpose-built for creators
+GeForce NOW Cloud Gaming
+RTX-powered cloud gaming. Choose from 3 memberships
+NVIDIA App
+Optimize gaming, streaming, and AI-powered creativity
+NVIDIA Broadcast App
+AI-enhanced voice and video for next-level streams, videos, and calls
+SHIELD TV
+World-class streaming media performance
+Graphics Cards and GPUs
+Blackwell Architecture
+The engine of the new industrial revolution
+Hopper Architecture
+High performance, scalability, and security for every data center
+Ada Lovelace Architecture
+Performance and energy efficiency for endless possibilities
+GeForce Graphics Cards
+RTX graphics cards bring game-changing AI capabilities
+NVIDIA RTX PRO
+Accelerating professional AI, graphics, rendering and compute workloads
+Virtual GPU
+Virtual solutions for scalable, high-performance computing
+Laptops
+GeForce Laptops
+GPU-powered laptops for gamers and creators
+Studio Laptops
+High performance laptops purpose-built for creators
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Networking
+Overview
+Accelerated networks for modern workloads
+DPUs and SuperNICs
+Software-defined hardware accelerators for networking, storage, and security
+Ethernet
+Ethernet performance, availability, and ease of use across a wide range of applications
+InfiniBand
+High-performance networking for super computers, AI, and cloud data centers
+Networking Software
+Networking software for optimized performance and scalability
+Network Acceleration
+IO subsystem for modern, GPU-accelerated data centers
+Professional Workstations
+Overview
+Accelerating professional AI, graphics, rendering, and compute workloads
+DGX Spark
+A Grace Blackwell AI Supercomputer on your desk
+DGX Station
+The ultimate desktop AI supercomputer powered by NVIDIA Grace Blackwell
+NVIDIA RTX PRO AI Workstations
+Accelerate innovation and productivity in AI workflows
+NVIDIA RTX PRO Desktops
+Powerful AI, graphics, rendering, and compute workloads
+NVIDIA RTX PRO Laptops
+Accelerate professional AI and visual computing from anywhere
+Software
+Agentic AI Models - Nemotron
+AI Agents - NeMo
+AI Blueprints
+AI Inference - Dynamo
+AI Inference - NIM
+AI Microservices - CUDA-X
+Automotive - DRIVE
+Data Science - Apache Spark
+Data Science - RAPIDS
+Decision Optimization - cuOpt
+Healthcare - Clara
+Industrial AI - Omniverse
+Intelligent Video Analytics - Metropolis
+NVIDIA AI Enterprise
+NVIDIA Mission Control
+NVIDIA Run:ai
+Physical AI - Cosmos
+Robotics - Isaac
+Telecommunications - Aerial
+See All Software
+Tools
+AI Workbench
+Simplify AI development with NVIDIA AI Workbench on GPUs
+API Catalog
+Explore NVIDIA's AI models, blueprints, and tools for developers
+Data Center Management
+AI and HPC software solutions for data center acceleration
+GPU Monitoring
+Monitor and manage GPU performance in cluster environments
+Nsight
+Explore NVIDIA developer tools for AI, graphics, and HPC
+NGC Catalog
+Discover GPU-optimized AI, HPC, and data science software
+NVIDIA App for Laptops
+Optimize enterprise GPU management
+NVIDIA NGC
+Accelerate AI and HPC workloads with NVIDIA GPU Cloud solutions
+Desktop Manager
+Enhance multi-display productivity with NVIDIA RTX Desktop Manager
+RTX Accelerated Creative Apps
+Creative tools and AI-powered apps for artists and designers
+Video Conferencing
+AI-powered audio and video enhancement
+Solutions
+Artificial Intelligence
+Overview
+Add intelligence and efficiency to your business with AI and machine learning
+Agentic AI
+Build AI agents designed to reason, plan, and act
+AI Data
+Powering a new class of enterprise infrastructure for AI
+Conversational AI
+Enables natural, personalized interactions with real-time speech AI
+Cybersecurity
+AI-driven solutions to strengthen cybersecurity and AI infrastructure
+Data Science
+Iterate on large datasets, deploy models more frequently, and lower total cost
+Inference
+Drive breakthrough performance with AI-enabled applications and services
+Cloud and Data Center
+Overview
+Powering AI, HPC, and modern workloads with NVIDIA
+AI Data Platform for Enterprise
+Bringing enterprise storage into the era of agentic AI
+AI Factory
+Full-stack infrastructure for scalable AI workloads
+Accelerated Computing
+Accelerated computing uses specialized hardware to boost IT performance
+Cloud Computing
+On-demand IT resources and services, enabling scalability and intelligent insights
+Colocation
+Accelerate the scaling of AI across your organization
+Networking
+High speed ethernet interconnect solutions and services
+Sustainable Computing
+Save energy and lower cost with AI and accelerated computing
+Virtualization
+NVIDIA virtual GPU software delivers powerful GPU performance
+Design and Simulation
+Overview
+Streamline building, operating, and connecting metaverse apps
+Computer Aided-Engineering
+Develop real-time interactive design using AI-accelerated real-time digital twins
+Digital Twin Development
+Harness the power of large-scale, physically-based OpenUSD simulation
+Rendering
+Bring state-of-the-art rendering to professional workflows
+Robotic Simulation
+Innovative solutions to take on your robotics, edge, and vision AI challenges
+Scientific Visualization
+Enablies researchers to visualize their large datasets at interactive speeds
+Vehicle Simulation
+AI-defined vehicles are transforming the future of mobility
+Extended Reality
+Transform workflows with immersive, scalable interactions in virtual environments
+High-Performance Computing
+Overview
+Discover NVIDIA’s HPC solutions for AI, simulation, and accelerated computing
+HPC and AI
+Boost accuracy with GPU-accelerating HPC and AI
+Scientific Visualization
+Enables researchers to visualize large datasets at interactive speeds
+Simulation and Modeling
+Accelerate simulation workloads
+Quantum Computing
+Fast-tracking the advancement of scientific innovations with QPUs
+Robotics and Edge AI
+Overview
+Innovative solutions to take on robotics, edge, and vision AI challenges
+Robotics
+GPU-accelerated advances in AI perception, simulation, and software
+Edge AI
+Bring the power of NVIDIA AI to the edge for real-time decision-making solutions
+Vision AI
+Transform data into valuable insights using vision AI
+Autonomous Vehicles
+Overview
+AI-enhanced vehicles are transforming the future of mobility
+Infrastructure
+Essential data center tools for safe autonomous vehicle development
+Simulation
+Explore high-fidelity sensor simulation for safe autonomous vehicle development
+In-Vehicle Computing
+Develop automated driving functions and immersive in-cabin experiences
+Safety
+State-of-the-art system for AV safety, from the cloud to the car
+Industries
+Overview
+Architecture, Engineering, Construction & Operations
+Automotive
+Cybersecurity
+Energy
+Financial Services
+Healthcare and Life Sciences
+Higher Education
+Game Development
+Global Public Sector
+Manufacturing
+Media and Entertainment
+US Public Sector
+Restaurants
+Retail and CPG
+Robotics
+Smart Cities
+Supercomputing
+Telecommunications
+Drivers
+Support
+Cloud & Data Center
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Overview
+NVIDIA Cloud Partners
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+Overview
+DGX Platform
+DGX SuperPOD
+DGX BasePOD
+Get DGX
+DGX Cloud
+DGX Cloud Benchmarking
+DGX Cloud on CSPs
+DGX Cloud Lepton
+DGX Cloud Innovation Lab
+Get Started With DGX Cloud
+Omniverse on DGX Cloud
+Grace CPU
+Overview
+NVIDIA GB300 NVL72
+NVIDIA GB200 NVL72
+Grace CPU Superchip
+Grace Hopper Superchip
+BlueField Networking Platform
+NVIDIA-Certified Systems
+Overview
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+Overview
+AI Enterprise Suite
+Overview
+Trial
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+DGX Cloud
+Grace CPU
+BlueField Networking Platform
+NVIDIA-Certified Systems
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+AI Enterprise Suite
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+Solutions
+Solutions
+Accelerated Computing
+AI Data Platform for Enterprise
+AI Factory
+Cloud Computing
+Cloud Computing
+Overview
+NVIDIA Cloud Partners
+Colocation
+Edge Computing
+High Performance Computing
+Networking
+Sustainable Computing
+Virtualization
+MLOps
+Products
+Products
+Overview
+DGX Platform
+DGX SuperPOD
+DGX BasePOD
+Get DGX
+DGX Cloud
+DGX Cloud
+DGX Cloud Benchmarking
+DGX Cloud on CSPs
+DGX Cloud Lepton
+DGX Cloud Innovation Lab
+Get Started With DGX Cloud
+Omniverse on DGX Cloud
+Grace CPU
+Grace CPU
+Overview
+NVIDIA GB300 NVL72
+NVIDIA GB200 NVL72
+Grace CPU Superchip
+Grace Hopper Superchip
+BlueField Networking Platform
+NVIDIA-Certified Systems
+NVIDIA-Certified Systems
+Overview
+RTX PRO Server
+Where to Buy
+Data Center GPUs
+Data Center GPUs
+GB300 NVL72
+GB200 NVL72
+RTX PRO 6000 Server
+All GPUs
+Line Card
+Test Drive
+Software
+Software
+Overview
+AI Enterprise Suite
+AI Enterprise Suite
+Overview
+Trial
+Base Command
+Base Command Manager
+CUDA-X
+DGX Cloud
+Magnum IO
+Morpheus
+NGC Catalog
+Networking
+Virtualization
+Technologies
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+NVIDIA Ada Lovelace Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink Fusion
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Secure AI Compatibility Matrix
+Where to Buy
+Get Started
+NVIDIA NVLink and NVLink Switch
+The building blocks of high-speed, multi-GPU communication for feeding large datasets faster into models and rapidly exchanging data between GPUs.
+Introduction
+NVLink
+NVLink Switch
+NVLink Fusion
+NVLink Switch Specifications
+Introduction
+NVLink
+NVLink Switch
+NVLink Fusion
+NVLink Switch Specifications
+Introduction
+NVLink
+NVLink Switch
+NVLink Fusion
+NVLink Switch Specifications
+A Need for Faster Scale-Up Interconnects
+Unlocking the full potential of exascale computing and trillion-parameter AI models hinges on swift, seamless communication between every GPU within a server cluster. The fifth generation of NVIDIA NVLink™ is a scale-up interconnect which supercharges AI reasoning and accelerates performance for trillion-parameter inference models.
+Maximize System Throughput with NVIDIA NVLink
+Fifth-generation NVLink vastly improves scalability for larger multi-GPU systems by enabling GPUs to share memory and computations for training, inference, and reasoning workflows. A single
+NVIDIA Blackwell GPU
+supports up to 18 NVLink 100 gigabyte-per-second (GB/s) connections for a total bandwidth of 1.8 terabytes per second (TB/s )—2X more bandwidth than the previous generation and over 14X the bandwidth of PCIe Gen5. Server platforms like the NVIDIA GB300 NVL72 take advantage of this technology to deliver greater scalability for today’s most complex large models.
+NVLink At-Scale Performance
+NVLink in NVIDIA GB300 increases inter-GPU communication bandwidth 2X compared to the previous generation, so researchers can use larger, more sophisticated applications to solve more complex problems.
+Raise Reasoning Throughput With NVLink Communications
+Fully Connect GPUs With NVIDIA NVLink and NVLink Switch
+NVLink is a 1.8TB/s bidirectional, direct GPU-to-GPU interconnect that scales multi-GPU input and output (IO) within a server. The NVIDIA NVLink Switch chips connect multiple NVLinks to provide all-to-all GPU communication at full NVLink speed within a single rack and between racks.
+To enable high-speed, collective operations, each NVLink Switch has engines for NVIDIA Scalable Hierarchical Aggregation and Reduction Protocol (SHARP)™ for in-network reductions and multicast acceleration.
+Learn More About NVLink and NVLink Switch
+Accelerate Test-Time Reasoning for Trillion- Parameter Models With NVLink Switch System
+With NVLink Switch, NVLink connections can be extended across nodes to create a seamless, high-bandwidth, multi-node GPU cluster—effectively forming a data-center-sized GPU. NVIDIA NVLink Switch enables 130TB/s of GPU bandwidth in one GB300 NVL72 for large model parallelism. Multi-server clusters with NVLink scale GPU communications in balance with the increased computing, so NVL72 can support 9X the GPU count than a single eight-GPU system.
+Learn More About NVIDIA GB300 NVL72
+NVIDIA NVLink Switch
+The NVIDIA NVLink 5 Switch features 144 NVLink ports with a non-blocking switching capacity of 14.4TB/s. The rack switch is designed to provide high bandwidth and low latency in NVIDIA GB300 NVL72 systems supporting external fifth-generation NVLink connectivity.
+NVIDIA NVLink Fusion
+NVIDIA NVLink™ Fusion delivers industry-leading AI scale-up and scale-out performance with NVIDIA technology plus semi-custom ASICs or CPUs, enabling hyperscalers to build an ASIC hybrid AI infrastructure with NVIDIA NVLink technology and rack-scale architecture.
+Learn More
+Scaling From Enterprise to Exascale
+Full Connection for Unparalleled Performance
+The NVLink Switch is the first rack-level switch chip capable of supporting up to 576 fully connected GPUs in a non-blocking compute fabric. The NVLink Switch interconnects every GPU pair at an incredible 1,800GB/s. It supports full all-to-all communication. The 72 GPUs in the NVIDIA GB300 NVL72 can be used as a single high-performance accelerator with up to 1.4 exaFLOPS of AI compute power.
+The Most Powerful AI and HPC Platform
+NVLink and NVLink Switch are essential building blocks of the complete NVIDIA data center solution that incorporates hardware, networking, software, libraries, and optimized AI models and applications from the NVIDIA AI Enterprise software suite and the NVIDIA NGC™ catalog. The most powerful end-to-end AI and HPC platform, it allows researchers to deliver real-world results and deploy solutions into production, driving unprecedented acceleration at every scale.
+Specifications
+NVLink
+NVLink Switch
+Third Generation
+Fourth Generation
+Fifth Generation
+NVLink bandwidth per GPU
+600GB/s
+900GB/s
+1,800GB/s
+Maximum Number of Links per GPU
+Supported NVIDIA Architectures
+NVIDIA Ampere architecture
+NVIDIA Hopper™ architecture
+NVIDIA Blackwell architecture
+NVLink 3 Switch
+NVLink 4 Switch
+NVLink 5 Switch
+Number of GPUs with direct connection within a NVLink domain
+Up to 8
+Up to 8
+Up to 576
+NVSwitch GPU-to-GPU bandwidth
+600GB/s
+900GB/s
+1,800GB/s
+Total aggregate bandwidth
+4.8TB/s
+7.2TB/s
+1PB/s
+Supported NVIDIA architectures
+NVIDIA Ampere architecture
+NVIDIA Hopper™ architecture
+NVIDIA Blackwell architecture
+Preliminary specifications; may be subject to change.
+NVIDIA Blackwell Maximizes ROI in AI Inference
+NVIDIA Blackwell enables the highest AI factory revenue: A $5M investment in GB200 NVL72 generates $75 million in token revenue– a 15x return on investment. This includes deep co-design across NVIDIA Blackwell, NVLink™, and NVLink Switch for scale-out; NVFP4 for low-precision accuracy; and NVIDIA Dynamo and TensorRT™ LLM for speed and flexibility—as well as development with community frameworks SGLang, vLLM, and more.
+Explore Key Results
+Take a deep dive into the NVIDIA Blackwell architecture.
+Learn More
+Products
+Data Center GPUs
+NVIDIA DGX Platform
+NVIDIA HGX Platform
+Networking Products
+Virtual GPUs
+Technologies
+NVIDIA Blackwell Architecture
+NVIDIA Hopper Architecture
+Confidential Computing
+Multi-Instance GPU
+NVLink-C2C
+NVLink/NVSwitch
+Tensor Cores
+Resources
+Accelerated Apps Catalog
+Blackwell Resources Center
+Data Center GPUs
+Data Center GPU Line Card
+Data Center GPUs Resource Center
+Data Center Product Performance
+Deep Learning Institute
+Energy Efficiency Calculator
+GPU Cloud Computing
+MLPerf Benchmarks
+NGC Catalog
+NVIDIA-Certified Systems
+NVIDIA Data Center Corporate Blogs
+NVIDIA Data Center Technical Blogs
+Qualified System Catalog
+Where to Buy
+Company Info
+About Us
+Company Overview
+Investors
+Venture Capital (NVentures)
+NVIDIA Foundation
+Research
+Social Responsibility
+Technologies
+Careers
+Follow Data Center
+NVIDIA
+United States
+Privacy Policy
+Your Privacy Choices
+Terms of Service
+Accessibility
+Corporate Policies
+Product Security
+Contact
+Copyright © 2025 NVIDIA Corporation
